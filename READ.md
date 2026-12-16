@@ -25,9 +25,9 @@ An embedded hardware-software prototype of a 4-floor elevator control system dev
 ## Prototype Demo & Media
 
 ### Demonstration Video
-<video src="https://github.com/osmankocubaba/esp32-4-floor-elevator/raw/main/4th%20floor%20elevator.mp4" controls width="100%"></video>
+[Watch the 4-Floor Elevator Prototype Demo on YouTube](https://youtube.com/shorts/5uLQcvsShI0)
 
-*(If the embedded player does not load in your browser, you can [download or view the demo video directly here](4th%20floor%20elevator.mp4).)*
+
 
 ---
 
