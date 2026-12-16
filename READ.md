@@ -22,6 +22,29 @@ An embedded hardware-software prototype of a 4-floor elevator control system dev
 | **FSR Overload Sensor** | `AO` (`10 kΩ` pull-down) | `35` |
 | **Alarm LED** | Red LED | `12` |
 
+## Prototype Demo & Media
+
+### Demonstration Video
+<video src="https://github.com/osmankocubaba/esp32-4-floor-elevator/raw/main/4th%20floor%20elevator.mp4" controls width="100%"></video>
+
+*(If the embedded player does not load in your browser, you can [download or view the demo video directly here](4th%20floor%20elevator.mp4).)*
+
+---
+
+### Hardware & Prototype Gallery
+
+| View 1 | View 2 |
+| :---: | :---: |
+| ![Prototype View 1](71aed551-da71-4d87-8b1b-dcc5887428a6.jpg) | ![Prototype View 2](836974de-9296-42b8-9a3a-872425566b06.jpg) |
+
+| View 3 | View 4 |
+| :---: | :---: |
+| ![Prototype View 3](a65509cf-73dd-4427-9cb4-6212f0998b60.jpg) | ![Prototype View 4](b08ec626-4d51-4c54-98c1-fb0ca586e298.jpg) |
+
+| View 5 |
+| :---: |
+| ![Prototype View 5](e72c14d2-a637-4206-ab8e-a086d59ca041.jpg) |
+
 ## Acknowledgments
 * Developed by **Osman Koçubaba** as part of Electrical and Electronics Engineering undergraduate coursework.
 * Generative AI tools were used to assist with code structuring, debugging, and documentation.
